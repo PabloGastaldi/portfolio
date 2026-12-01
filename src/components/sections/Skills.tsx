@@ -4,7 +4,7 @@ import { skills } from '@/data/skills';
 import { profile } from '@/data/profile';
 import type { Pillar, Skill } from '@/types/content';
 
-const PILLAR_ORDER: Pillar[] = ['data', 'ai', 'comex', 'languages'];
+const PILLAR_ORDER: Pillar[] = ['functional', 'data', 'ai', 'comex', 'tools', 'languages'];
 
 export function Skills() {
   const languageSkills: Skill[] = profile.languages.map((lang) => ({

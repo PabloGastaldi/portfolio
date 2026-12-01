@@ -26,6 +26,6 @@ export const weather: WeatherConfig = {
 };
 
 export const cv: CvConfig = {
-  pdfPath: '/cv-pablo-gastaldi.pdf',
-  downloadName: 'cv-pablo-gastaldi.pdf',
+  pdfPath: '/cv/Pablo-Gastaldi-CV.pdf',
+  downloadName: 'Pablo-Gastaldi-CV.pdf',
 };

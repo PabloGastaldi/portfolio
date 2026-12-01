@@ -4,19 +4,14 @@ export const projects: Project[] = [
   {
     slug: 'trade-ai',
     title: 'trade.ai',
+    label: 'Proyecto personal',
     image: '/projects/trade-ai.png',
     summary:
-      'Plataforma de inteligencia para comercio exterior. Construida con IA: RAG, embeddings e integración de APIs de modelos. Convierte normativa, NCM y datos de exportación en decisiones accionables.',
+      'Problema: consultar normativa de comercio exterior (NCM, aranceles, preferencias) obliga a cruzar varias fuentes oficiales dispersas.',
     description:
-      'trade.ai permite consultar el corpus de normativa de comercio exterior (NCM, aranceles, AFIP, Aduana) en lenguaje natural. Usa RAG sobre documentos reales y modelos de embeddings para recuperar contexto relevante antes de generar respuestas. No es un chatbot genérico: es un sistema especializado en el dominio de comex argentino.',
-    stack: ['Next.js', 'Python', 'RAG', 'Embeddings', 'APIs de modelos', 'PostgreSQL'],
-    highlights: [
-      'RAG sobre corpus de normativa NCM y AFIP',
-      'Pipeline de embeddings para recuperación semántica',
-      'Integración con APIs de modelos (Claude, OpenAI)',
-      'UI conversacional para consultas en lenguaje natural',
-      'Plataforma funcional en producción',
-    ],
+      'Alcance y decisiones: definí las funcionalidades (calculadora de importación, clasificador NCM, comparador de países) y acoté el producto a importaciones para priorizar.\n\nCómo se construyó: escribí la especificación de cada funcionalidad y coordiné su desarrollo con agentes de IA (Claude Code) en entregas secuenciales, validando cada una antes de avanzar. Diseñé el modelo de datos (más de 26.000 posiciones NCM y unos 52.500 registros de preferencias del MERCOSUR) y un clasificador en tres etapas que solo devuelve posiciones validadas contra la base real.',
+    stack: ['Next.js', 'Python', 'PostgreSQL/Supabase', 'RAG', 'APIs de Anthropic y OpenAI'],
+    highlights: [],
     featured: true,
     order: 0,
     links: [
@@ -28,10 +23,11 @@ export const projects: Project[] = [
     slug: 'perfil-exportador',
     title: 'Perfil Exportador de la Ciudad de Santa Fe',
     image: '/projects/perfil-exportador.png',
-    summary: 'Perfil exportador desarrollado para ACICE, documento orientado al análisis de las exportaciones de empresas santafesinas. Para su elaboración se utilizaron Python, SQL, Excel y Power BI con el objetivo de procesar, estructurar y visualizar datos de comercio exterior argentino. El proyecto combinó automatización y análisis económico para transformar bases dispersas en información estratégica orientada a la toma de decisiones.',
+    summary: 'Construí la base de datos de exportaciones 2025 de la Ciudad de Santa Fe durante mi pasantía en ACICE, y de ese trabajo salió el Perfil Exportador publicado: un informe sobre las exportaciones de empresas santafesinas, elaborado con Python, SQL, Excel y Power BI.',
     description: 'Se construyó un pipeline de limpieza y normalización de datos comerciales, integrando múltiples fuentes para analizar exportaciones, sectores productivos y evolución de mercados internacionales. Más allá de la dimensión técnica, el trabajo requirió interpretación coyuntural y criterio político-económico para contextualizar tendencias, cambios regulatorios y dinámicas del comercio internacional.',
     stack: ['Python', 'SQL', 'Excel', 'Power BI'],
     highlights: [
+      'Creación y gestión de la base de datos de exportaciones 2025 de la Ciudad de Santa Fe',
       'Procesamiento y limpieza de datos con Python y SQL',
       'Modelado y visualización estratégica en Power BI',
       'Automatización y normalización de bases comerciales',
@@ -86,23 +82,5 @@ export const projects: Project[] = [
       { label: 'Visitar Analix', href: 'https://analix-nine.vercel.app' },
       { label: 'Ver en GitHub', href: 'https://github.com/PabloGastaldi/Analix' },
     ],
-  },
-  {
-    slug: 'dashboard-finanzas',
-    title: 'Dashboard de operaciones bursátiles',
-    image: '/projects/dashboard-finanzas.png',
-    summary:
-      'Tablero personal para ordenar y entender mi operatoria en acciones. Construido con Python y scraping de los reportes PDF del broker, transformados en datos limpios listos para visualizar.',
-    description:
-      'Surge de un objetivo personal concreto para 2026: ordenar y entender mis finanzas vinculadas a operaciones bursátiles, y usar el proceso como aprendizaje práctico de Python y visualización de datos. El dashboard consolida volumen operado, ticket promedio, cantidad de operaciones, distribución temporal, concentración por activo y comportamiento semanal. El foco inicial no es medir el rendimiento sino entender el patrón de operatoria. El principal desafío fue el origen de los datos: el broker entrega los reportes en PDF, así que armé un scraper en Python que extrae los movimientos y los transforma en tablas limpias. Próximo paso: sumar PnL, curva de equity, drawdown y métricas de eficiencia para pasar de un tablero descriptivo a uno verdaderamente analítico.',
-    stack: ['Python', 'pandas', 'PDF Scraping', 'Visualización de datos'],
-    highlights: [
-      'Scraper en Python para extraer operaciones desde los reportes PDF del broker',
-      'Métricas operativas: volumen, ticket promedio, distribución temporal, concentración por activo',
-      'Foco en entender el comportamiento, no en medir el rendimiento',
-      'Roadmap: PnL, curva de equity, drawdown y métricas de eficiencia',
-    ],
-    order: 4,
-    links: [],
   },
 ];

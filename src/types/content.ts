@@ -1,4 +1,4 @@
-export type Pillar = 'data' | 'ai' | 'comex' | 'languages';
+export type Pillar = 'functional' | 'data' | 'ai' | 'comex' | 'tools' | 'languages';
 
 export interface Profile {
   name: string;
@@ -22,6 +22,7 @@ export interface ProjectLink {
 export interface Project {
   slug: string;
   title: string;
+  label?: string;
   summary: string;
   description: string;
   image?: string;

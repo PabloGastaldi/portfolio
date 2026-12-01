@@ -1,10 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-const cv = {
-  pdfPath: '/cv/Pablo-Gastaldi-CV.pdf',
-  downloadName: 'Pablo-Gastaldi-CV.pdf',
-};
+import { cv } from '@/data/desktop';
 
 type Availability = 'checking' | 'available' | 'missing';
 

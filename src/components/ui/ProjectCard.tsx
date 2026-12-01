@@ -66,9 +66,9 @@ export function ProjectCard({ project }: ProjectCardProps) {
       <div className="flex flex-col gap-4 p-6">
         <div className="flex flex-col gap-1">
           <h3 className="text-lg font-semibold">{project.title}</h3>
-          {project.featured && (
+          {(project.label || project.featured) && (
             <span className="inline-block w-fit rounded-full bg-accent/10 px-2 py-0.5 text-xs font-medium text-accent">
-              Proyecto destacado
+              {project.label ?? 'Proyecto destacado'}
             </span>
           )}
           {project.upcoming && (
@@ -81,7 +81,9 @@ export function ProjectCard({ project }: ProjectCardProps) {
         <p className="text-sm leading-relaxed">{project.summary}</p>
 
         {(project.featured || project.wide) && project.description && (
-          <p className="text-sm leading-relaxed text-foreground/70">{project.description}</p>
+          <p className="text-sm leading-relaxed whitespace-pre-line text-foreground/70">
+            {project.description}
+          </p>
         )}
 
         {project.highlights.length > 0 && (

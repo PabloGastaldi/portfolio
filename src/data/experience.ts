@@ -9,31 +9,30 @@ export const experiences: Experience[] = [
     location: 'Remoto',
     startDate: '2026-01',
     summary:
-      'Análisis semanal de acontecimientos internacionales de alto impacto y artículos mensuales en profundidad sobre asuntos globales.',
+      'Análisis semanales y artículos mensuales en profundidad sobre geopolítica de tecnologías estratégicas.',
     highlights: [
-      'Traducción de temas políticos y económicos complejos en análisis claros y estructurados.',
-      'Contenido dirigido a audiencia general y profesional.',
+      'Investigación sobre la cartera de proyectos de litio en Argentina con un pipeline de datos propio (PostgreSQL, Python, Tableau, QGIS).',
     ],
     order: 0,
   },
   {
     slug: 'trade-ai',
-    role: 'Gestión de datos y procesos',
-    organization: 'trade.ai (proyecto propio)',
+    role: 'Proyecto personal · Producto y requerimientos',
+    organization: 'trade.ai',
     url: 'https://tradeai.ar',
     location: 'Santa Fe, Argentina',
     startDate: '2025-12',
     summary:
-      'Desarrollo de una plataforma basada en IA para asistir en procesos de comercio exterior en Argentina.',
+      'Plataforma de consulta de normativa aduanera para comercio exterior en Argentina, definida y construida de punta a punta.',
     highlights: [
-      'Integración y estructuración de bases de datos normativas (NCM, aranceles, regulaciones) para su consulta automatizada.',
-      'Prototipo funcional capaz de responder consultas sobre importaciones y exportaciones con base en la normativa vigente.',
+      'Definición del alcance y las funcionalidades (calculadora de importación, clasificador NCM, comparador de países), acotando el producto a importaciones para priorizar.',
+      'Especificación y validación de cada entrega, desarrolladas con agentes de IA (Claude Code) en entregas secuenciales.',
     ],
     order: 1,
   },
   {
     slug: 'acice',
-    role: 'Pasante',
+    role: 'Pasante · Analista de datos',
     organization: 'Agencia de Cooperación, Inversiones y Comercio Exterior de la Ciudad de Santa Fe',
     location: 'Santa Fe, Argentina',
     startDate: '2025-09',
@@ -41,10 +40,9 @@ export const experiences: Experience[] = [
     summary:
       'Pasantía en el área de comercio exterior con foco en gestión, análisis y publicación de datos.',
     highlights: [
-      'Organización de eventos vinculados al comercio exterior (Semana Comex).',
-      'Gestión, análisis y publicación de datos de comercio exterior.',
-      'Redacción de documentos de carácter público.',
-      'Creación y gestión de una base de datos sobre las exportaciones 2025 de la Ciudad de Santa Fe. A partir de ese trabajo, y con Python y Tableau, se encuentra en desarrollo el Perfil Exportador de la ciudad.',
+      'Construí la base de datos de exportaciones 2025 de la ciudad, que sirvió de base para el Perfil Exportador de Santa Fe (Python, SQL, Power BI).',
+      'Colaboré en la organización de eventos de promoción de comercio exterior como Semana Comex.',
+      'Redacté documentos públicos y publiqué datos de comercio exterior.',
     ],
     order: 2,
   },

@@ -1,9 +1,11 @@
 import type { Skill, Pillar } from '@/types/content';
 
 const PILLAR_LABELS: Record<Pillar, string> = {
+  functional: 'Análisis funcional y gestión',
   data: 'Datos',
-  ai: 'IA y Automatización',
-  comex: 'Comex y Dominio',
+  ai: 'IA',
+  comex: 'Dominio',
+  tools: 'Herramientas',
   languages: 'Idiomas',
 };
 

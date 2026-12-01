@@ -1,8 +1,7 @@
 import { Section } from '@/components/ui/Section';
 import { ExperienceItem } from '@/components/ui/ExperienceItem';
 import { experiences } from '@/data/experience';
-
-const CV_PATH = '/cv/Pablo-Gastaldi-CV.pdf';
+import { cv } from '@/data/desktop';
 
 export function Experience() {
   const sorted = [...experiences].sort((a, b) => a.order - b.order);
@@ -11,7 +10,7 @@ export function Experience() {
     <Section id="experiencia" label="Experiencia profesional" heading="Experiencia">
       <div className="mb-8 flex justify-start sm:justify-end">
         <a
-          href={CV_PATH}
+          href={cv.pdfPath}
           target="_blank"
           rel="noopener noreferrer"
           className="focus-visible:ring-accent inline-flex items-center gap-2 rounded-full border border-border bg-background/60 px-4 py-2 text-sm font-medium transition-colors hover:border-foreground/40 hover:bg-background focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:outline-none"
